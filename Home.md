@@ -9,7 +9,7 @@
 ### Contents
 
 - [Introduction](1.-Introduction)
-  - [The La Liga, the Premier League, and the Bundesliga](1.-Introduction#the-la-liga-the-premier-league-and-the-bundesliga)
+  - [La Liga, the Premier League, and the Bundesliga](1.-Introduction#la-liga-the-premier-league-and-the-bundesliga)
   - [The Major League Soccer](1.-Introduction#the-major-league-soccer)
   - [The Current Project: Aim, Research Question, and Hypothesis](1.-Introduction#the-current-project-aim-research-question-and-hypothesis)
 - [Data Wrangling](2.-Data-Wrangling)
@@ -23,4 +23,8 @@
   - [Points Per Game and Win Proportions for Teams That Finished in the Top 4](3.-Exploratory-Data-Analysis#points-per-game-and-win-proportions-for-teams-that-finished-in-the-top-4)
   - [Comparing the Top 4 With Teams Outside the Top 4](3.-Exploratory-Data-Analysis#comparing-the-top-4-with-teams-outside-the-top-4)
 - [K-Means Clustering of Teams Based on Performances](4.-K-Means-Clustering-of-Teams-Based-on-Performances)
+  - [Cluster Sizes and Means](4.-K-Means-Clustering-of-Teams-Based-on-Performances#cluster-sizes-and-means)
+  - [Visualization of the Clusters](4.-K-Means-Clustering-of-Teams-Based-on-Performances#visualization-of-the-clusters)
 - [Conclusions and Final Thoughts](5.-Conclusions-and-Final-Thoughts)
+  - [Which Soccer League is the Most Competitive?](5.-Conclusions-and-Final-Thoughts#which-soccer-league-is-the-most-competitive)
+  - [Possible Explanations](5.-Conclusions-and-Final-Thoughts#possible-explanation)
