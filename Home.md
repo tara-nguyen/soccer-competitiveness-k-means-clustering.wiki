@@ -27,4 +27,4 @@
   - [Visualization of the Clusters](4.-K-Means-Clustering-of-Teams-Based-on-Performances#visualization-of-the-clusters)
 - [Conclusions and Final Thoughts](5.-Conclusions-and-Final-Thoughts)
   - [Which Soccer League is the Most Competitive?](5.-Conclusions-and-Final-Thoughts#which-soccer-league-is-the-most-competitive)
-  - [Possible Explanations](5.-Conclusions-and-Final-Thoughts#possible-explanation)
+  - [Possible Explanations and Confounding Factors](5.-Conclusions-and-Final-Thoughts#possible-explanation-and-confounding-factors)
